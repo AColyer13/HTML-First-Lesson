@@ -1,0 +1,159 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Styles the navigation bar to remove default list styling */
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    /* Displays navigation links inline for horizontal layout */
+    nav ul li {
+      display: inline;
+      margin-right: 20px;
+    }
+    /* Removes underlines from navigation links and styles them */
+    nav ul li a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+    /* Sets basic styling for the body */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1;
+      margin: 10px;
+      padding: 0;
+      background-color: #ffffff;
+    }
+    /* Styles form sections with padding and spacing */
+    fieldset {
+      margin-bottom: 20px;
+      padding: 10px;
+    }
+    /* Makes the fieldset legend bold */
+    legend {
+      font-weight: bold;
+    }
+    /* Arranges form labels */
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    /* Styles text input fields, email inputs, and textareas */
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    /* Styles the submit button */
+    input[type="submit"] {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    /* Changes button color when hovered */
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+    /* Ensures table borders are rounded */
+    table {
+      border-collapse: separate;
+      border-spacing: 0;
+      width: 100%;
+      border: 2px solid #000000;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+  </style>
+
+  <title>Module 1 HTML Assignment</title>
+</head>
+
+<body>
+  <!-- Navigation bar with links -->
+  <nav>
+    <ul>
+      <li><a href="https://www.youtube.com/">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Placeholder images with alternate text -->
+  <img src="https://placehold.co/300x200" alt="A beautiful landscape" width="230" height="150">
+  <img src="https://cdn.britannica.com/57/258357-050-796B2EB0/anthony-edwards-of-minnesota-timberwolves-at-first-round-playoffs-2024.jpg" alt="A beautiful landscape" width="230" height="150" style="border-radius: 15px;">
+
+  <!-- Form section for collecting user information -->
+  <form action="#" method="POST">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <!-- User name input -->
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <!-- Email input -->
+      <label for="user-email">Email:</label>
+      <input type="email" id="user-email" name="user-email" placeholder="Enter your email" required>
+
+      <!-- Message textarea -->
+      <label for="Message">Message</label>
+      <textarea id="message" name="message" rows="3" cols="45" placeholder="Enter your Message here..."></textarea>
+
+      <!-- Radio button selection for finding the site -->
+      <p>How did you find the site?</p>
+      <div>
+        <input type="radio" id="Google" name="findsite" value="Google">
+        <label for="Google">Google</label>
+
+        <input type="radio" id="Facebook" name="findsite" value="Facebook">
+        <label for="Facebook">Facebook</label>
+
+        <input type="radio" id="Friends/Family" name="findsite" value="Friends/Family">
+        <label for="Friends/Family">Friends/Family</label>
+
+        <input type="radio" id="Your Boy" name="findsite" value="Your Boy">
+        <label for="Your Boy">Your Boy</label>
+      </div>
+
+      <input type="submit" value="Submit">
+    </fieldset>
+  </form>
+
+  <!-- Table displaying product prices -->
+  <fieldset>
+    <legend>Products</legend>
+    <table border="1" cellspacing="0" cellpadding="5">
+      <tr>
+        <th>Product Name</th>
+        <th>Price</th>
+        <th>Quantity</th>
+      </tr>
+      <tr>
+        <td><code>Apples</code></td>
+        <td>1</td>
+        <td><code>1</code></td>
+      </tr>
+      <tr>
+        <td><code>Bananas</code></td>
+        <td>.25</td>
+        <td><code>1</code></td>
+      </tr>
+      <tr>
+        <td><code>Oranges</code></td>
+        <td>.5</td>
+        <td><code>1</code></td>
+      </tr>
+    </table>
+  </fieldset>
+</body>
+</html>
